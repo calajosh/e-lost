@@ -1,0 +1,410 @@
+﻿feature_type,example,description,source_page,usage_note
+orthographic_variation,atun / aton,Allen's suggested spelling atun was corrected by partners to Cebuano-style aton (o for final /u/).,p. 5,Treat final u/o as equivalent when matching; Do not use as dictionary entry
+orthographic_variation,á / à / â,"Baran's teaching diacritics: acute marks stress, grave final glottal stop, circumflex both; Lawisanons do not write them.",p. 5,Strip diacritics before matching; real text will lack them
+phonolexical_variation,Lawís / Lawisánon,"Lawisánon is the demonym, from Lawís 'Madridejos' plus -(h)ánon 'origin'.",p. 6,Self-identification term; Do not use as dictionary entry
+phonolexical_variation,Linawís / Linawisánon,Extra-community names for the variety: 'Madridejos speech' and 'Lawisanon speech'.,p. 6,Self-identification term; Do not use as dictionary entry
+phonolexical_variation,Bisayâ / Binisayâ,Intra-community names for the variety; Binisayâ has infix <in> 'speech'.,p. 6,Metalinguistic cue only; Do not use as dictionary entry
+phonolexical_variation,Bantáyan / Cebú / Súgbo,Names speakers may use for their variety to stress Bantayan or Cebuano membership.,p. 6,Metalinguistic cue only; Do not use as dictionary entry
+code_switching,saksaksinágol,"Partners' word for Linawis as a hodgepodge of Cebuano, Hiligaynon, Waray, Masbatenyo, Binantayan, Sinantape.",p. 7,Possible Linawis self-description token; Do not use as dictionary entry
+code_switching,Sayóp! Sorry. Táo lang pò,"Example (1): Linawis, English and Tagalog switched across sentence boundaries in one utterance.",p. 8,Expect eng/tgl tokens inside Linawis text; do not treat as Linawis lexicon; Do not use as dictionary entry
+code_switching,akon gi-pangáyo nga taga-Ø-an tánì =ta og sákto sa puhónan then,"Example (2): Hiligaynon tánì, Cebuano og, Tagalog puhónan and English then mixed within one sentence.",p. 8,Mixed-language sentence; per-token language tagging needed; Do not use as dictionary entry
+code_switching,hil subóng,Hiligaynon loan sometimes replacing Linawis sarâ 'now'.,p. 7,hil-marked alternant of a Linawis particle; Do not use as dictionary entry
+code_switching,hil tanì,Hiligaynon tanì sometimes replaces the hypothetical particle kúntà.,p. 7,hil-marked alternant of a Linawis particle; Do not use as dictionary entry
+code_switching,ánay / báwal / sulód,"Figure 4 sign mixes Linawis ánay, Tagalog báwal and Cebuano sulód.",p. 9,Written code-mixing example; Do not use as dictionary entry
+code_switching,sing / og,Free variation between Linawis non-prominent sing and Cebuano og; replacive loans treated as part of the system.,p. 59,"sing is a Linawis-leaning cue, og is shared with ceb; Do not use as dictionary entry"
+code_switching,alas-dóse i médya / tráyntay dos,"Spanish numeral phrases joined with i/=y, e.g. 'twelve o'clock and a half', 'thirty one'.",p. 23,Spanish numerals: expect spa tokens in Linawis; Do not use as dictionary entry
+code_switching,si tíyà lang=úntà=to ang survivor,Example (39): English survivor used as a nominal predicate in a Linawis clause.,p. 37,English noun in Linawis frame; Do not use as dictionary entry
+code_switching,enrollment na=lat=ba sang ka-puya-hán,Example (44): English enrollment as clause head with Linawis particles and ka- -hán.,p. 40,English noun in Linawis frame; Do not use as dictionary entry
+code_switching,waw' ka customer,Example (45): native numeral 'eight' plus counter ka and English customer.,p. 40,Mixed numeral phrase; Do not use as dictionary entry
+code_switching,chicharón nga tag-síngko,Example (46): Spanish-derived chicharón with Spanish numeral síngko and tag- 'worth'.,p. 40,Spanish loans with Linawis nga/tag-; Do not use as dictionary entry
+code_switching,g=ádto=ng n-ag-three-months akó dídto,Example (22): English 'three-months' inside a Linawis verb with n-ag- prefix.,p. 28,English stem under Linawis affixes; Do not use as dictionary entry
+code_switching,gi-COVID,Example (25): English COVID takes the Linawis undergoer prefix gi-.,p. 30,Affixed English stem; Do not use as dictionary entry
+code_switching,n-ag-check sya sang laundry sa Cebu,Examples (93-94): English check and laundry inside Linawis clause with n-ag- and sang.,p. 55,Affixed English stem; Do not use as dictionary entry
+code_switching,gi-hátag sang puyá ang candy sa babáye,Example (4): Linawis clause with English candy as argument.,p. 19,English noun in Linawis frame; Do not use as dictionary entry
+code_switching,o founder sing Madridejos,Example (9): English founder with indefinite non-prominent sing.,p. 21,English noun in Linawis frame; Do not use as dictionary entry
+code_switching,m-ag-k<in>arâ sya kada=board-meeting,Example (71): Spanish-derived kada= with English board-meeting.,p. 48,Mixed spa/eng compound; Do not use as dictionary entry
+code_switching,observe-Ø ig-humán sinâ=níya ka-lígò,Example (65): English observe with Linawis imperative marker and timeframe prefix.,p. 47,English stem under Linawis affixes; Do not use as dictionary entry
+code_switching,peró,Example (100): Spanish-derived 'but' used within a Linawis sentence.,p. 56,spa-marked connective; Do not use as dictionary entry
+code_switching,imposíble kay ka-damô na=mang=gyod nga irô,"Example (101): Spanish-derived imposíble with Linawis kay, ka-damô and particles.",p. 56,spa loan in Linawis frame; Do not use as dictionary entry
+phonolexical_variation,sulô / s'ò / syò,"Three 'torch' forms: standard Cebuano/Hiligaynon sulô, northern Cebuano s'ò, and Linawis syò; possible shibboleth.",p. 9,syò is a Linawis-leaning cue; sulô/s'ò shared with ceb; Do not use as dictionary entry
+phonolexical_variation,lat / pod / sad,lat 'relational' is a partner-cited shibboleth that is often replaced by Cebuano pod or sad.,p. 9,lat is a strong Linawis cue candidate; pod/sad shared with ceb
+phonolexical_variation,guráng / (ti)gúwang,"guráng 'old' is a partner-cited shibboleth, often replaced by Cebuano (ti)gúwang.",p. 9,guráng is a strong Linawis cue candidate; (ti)gúwang is ceb
+phonolexical_variation,byay,Linawis 'house' with lateral vocalization from Proto-Bisayan *balay.,p. 9,Strong Bantayanon cue vs ceb balay; Do not use as dictionary entry
+phonolexical_variation,balay,Standard Cebuano form without lateral vocalization; may replace byay in Linawis speech.,p. 10,ceb alternant of byay; Do not use as dictionary entry
+phonolexical_variation,b'ay,"Further lateral deletion of baláy, as in Bohol, Leyte and Northern Cebuano.",p. 10,Variant of 'house'; add to variant list; Do not use as dictionary entry
+phonolexical_variation,Talangnan / Tyangnan,Barangay name with full form and a reduced form with affricated dental plus lateral loss.,"p. 4, p. 10",Place-name variants; Do not use as dictionary entry
+phonolexical_variation,Maalat,Barangay name pronounced with or without lateral deletion.,p. 15,Place-name variants; Do not use as dictionary entry
+phonolexical_variation,gâbi / gáb-i,"Both mean 'night'; San Agustin older speakers have a glottal stop before a consonant, elsewhere uncommon.",p. 12,Dialect variant pair; Do not use as dictionary entry
+phonolexical_variation,bunay,"Linawis 'whip' with final lateral vocalized, versus Cebuano bunal.",p. 14,Linawis/ceb contrast; Do not use as dictionary entry
+phonolexical_variation,lálom / láwom / lágyom,'Deep' with optional /l/ deletion; plural infix <g> yields lágyom via lateral vocalization.,p. 14,Variant set for 'deep'; Do not use as dictionary entry
+phonolexical_variation,syod / sudlanán,syod 'enter' becomes sudlanán 'container' with -(an)án through metathesis.,p. 14,Derived-form variants; Do not use as dictionary entry
+phonolexical_variation,úlo / 'o,'Head' with or without lateral deletion.,p. 15,Variant pair; Do not use as dictionary entry
+phonolexical_variation,sulód / s'od / syod,"'Enter' with no lateral process, lateral deletion, or lateral vocalization.",p. 15,Variant set; syod is Linawis-leaning; Do not use as dictionary entry
+phonolexical_variation,silíng / sígngan,silíng 'say' plus -an gives sígngan through vowel deletion and assimilation of l to g.,p. 16,Variant of 'say'; Do not use as dictionary entry
+phonolexical_variation,bátyag / dya,"Dental plus /y/ or /l/ clusters are affricated, as in bátyag and dya.",p. 16,Affrication cue; Do not use as dictionary entry
+phonolexical_variation,áwto,Vowel-initial loan from Spanish gets a glottal onset consonant.,p. 18,spa loan; Do not use as dictionary entry
+phonolexical_variation,simbáhan / símba,/h/ is inserted before vowel-initial suffix -an: símba 'attend mass' to simbáhan 'church'.,p. 18,Insertion pattern; Do not use as dictionary entry
+phonolexical_variation,alágian / ági,"Hiligaynon-derived 'path' lacks the onset consonant requirement, from ági 'pass'.",p. 18,hil-derived form; Do not use as dictionary entry
+phonolexical_variation,skwéla / payts,"Onsets and codas may have up to three consonants, e.g. skwéla 'attend school', payts 'good enough'.",p. 18,Loan-heavy consonant clusters; Do not use as dictionary entry
+phonolexical_variation,tyo / tuló,"'Three': tyo preferred by some partners, but tuló (Cebuano) is the only corpus form.",p. 40,Variant pair; tuló is ceb-shared; Do not use as dictionary entry
+phonolexical_variation,w(al)â / wà / w'a,"Negative epl appears as wal(â), wà and with deleted lateral w'a.",p. 35,Negative cue; variants should all be matched; Function-word cue: match as token or =clitic; Do not use as dictionary entry
+phonolexical_variation,pa,/p/ always [p]; 'persistence' shown as an example.,p. 11,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,ba,"/b/ is [b], optionally [β] before vowels; 'confirmatory'.",p. 11,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,búkid,'Mountain' with optional fricative [β] for /b/ between vowels.,p. 11,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,ta,'1sg.npm' with dental [t] in most contexts.,p. 11,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,tyos,"'Approach' with /t/ affricated before /s/, /j/, /l/.",p. 11,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,da,'Restrictive' with dental [d].,p. 11,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,sabadó,'Saturday' keeps dental [d] in loanwords.,p. 11,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,bayáran,'Pay' with intervocalic /d/ realized as a tap or rhotic.,p. 11,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,krúdo,'Oil' with /d/ in a loanword cluster.,p. 11,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,dya,"'Bring' with /d/ affricated before /s/, /j/, /l/.",p. 11,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,dídto,'There' with optional [l] or [ð] for /d/.,p. 11,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,dáyon,'Then' with /d/ optionally realized as a lateral.,p. 11,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,kamót,'Hand' with velar [k] in all contexts.,p. 11,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,ákon,'1sg.npm' with optional fricative [x] or [χ] for /k/.,p. 11,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,gamót,'Root' with velar [g].,p. 11,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,bagá,'Similarly' with optional fricative [ɣ] for /g/.,p. 11,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,íla,'Infatuate' with optional deletion of final glottal stop.,p. 11,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,huwát,'Wait' with deletable /l/ and /h/ realized as [h].,p. 13,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,bwían,'Release' with deleted /h/ in the realization.,p. 13,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,hamutáng,'Settle' with initial /h/ deletable.,p. 13,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,suwát,'Write' with /l/ lost between vowels.,p. 13,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,syod,'Inside' with /s/ realized as [ʃ] before /j/ or /l/.,"p. 13, p. 15",Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,ma,'Mom'; bilabial nasal [m] in all environments.,p. 13,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,na,'Transformative'; dental nasal [n̪] in all environments.,p. 13,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,nga,'Modifier'; velar nasal [ŋ] in all environments.,p. 13,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,pangbáyad,'Payment' with instrumental pang- keeping initial stop.,p. 13,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,pangúhà,'Getting' from paN- plus kuha; /N/ realized as [ŋ].,p. 13,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,pamáyad,'Pay up' from paN- plus bayad; /N/ becomes [m] with deletion of initial stop.,p. 13,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,manyód,'Going inside' from maN- plus syod; /N/ becomes dental [n̪].,p. 13,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,manlábang,'Crossing' from maN- plus labang; /N/ becomes alveolar [n].,p. 13,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,là,'Limiting' with /l/ as [l].,p. 15,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,sígngan,'Tell' with /l/ realized as [g] before a velar.,p. 15,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,súlti,'Say' with optional [d] for /l/ before a non-velar plosive.,p. 15,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,lagyóm,'Deep' (plural) with /l/ as [j] after a consonant.,p. 15,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,tyok,'Sprout' with optional deletion of /l/ after affricated /t/.,p. 15,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,w'a,'Left' with /l/ deleted between vowels.,p. 15,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,láwom,'Deep' with /l/ deleted between vowels.,p. 15,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,tingáy,'Dubitative' with /l/ deleted before final vowel.,"p. 15, p. 17",Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,wà,'Neg.epl' with /w/ realized as [w].,p. 15,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,ya,'Emphatic' with /j/ realized as [j].,p. 15,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,batyagón,'Feel symptoms' with optional /j/ deletion after affricate.,p. 15,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,ága,'Morning' with /a/ lengthened under penultimate stress.,p. 17,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,ági,'Pass' with lengthened stressed vowel.,p. 17,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,gira,'War' with lengthened /i/ and tap realization of d.,p. 17,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,gyápon,'Invariant' with glide before /a/.,p. 17,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,guráng,'Old' with /u/ realized as [ʊ/u/o].,p. 17,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,búhat,'Do' with lengthened stressed vowel.,p. 17,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,swát,'Write' with glide [w] after /s/.,p. 17,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,ábot,'Meet' with stress on open penultima.,p. 17,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,bántay,'Guard' with stress on closed penultima.,p. 17,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,abót,"'Product' with ultimate stress, contrasting with ábot.",p. 17,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+phonolexical_variation,Bantáy,"Name used to call a dog, stressed on the ultima.",p. 17,Phonemic/stress example: Do not use as dictionary entry; add to variant list
+discourse_particle,man / mang / ma / m=,"2p particle, explanatory: adds context presumed unknown to hearers; most frequent 2p particle.",p. 25,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+discourse_particle,na / n=,"2p particle, transformative: shows an expected, immediate change.",p. 25,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+discourse_particle,lang / là (war?) / l=,"2p particle, limiting: something is only a limited set within a larger set.",p. 25,"Function-word cue; ceb/hil/war-marked variants are weak cues, other variants stronger"
+discourse_particle,gayód / dyod (ceb) / gyod / gayd / gad (war) / gid (hil) / g=,"2p particle, assurance: presents something as irrefutable; g= is a proclitic form.",p. 25,"Function-word cue; ceb/hil/war-marked variants are weak cues, other variants stronger"
+discourse_particle,lat / sad (ceb) / pod (ceb) / man (hil),"2p particle, relational: shows sameness and relatedness; lat is a shibboleth.",p. 25,"Function-word cue; ceb/hil/war-marked variants are weak cues, other variants stronger"
+discourse_particle,pa / p=,"2p particle, persistence: state or action continues despite contrary expectation.",p. 25,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+discourse_particle,gà / ngánì / gánì / gálì / gày,"2p particle, persuasive: persuades hearers to share the speaker's stance.",p. 26,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+discourse_particle,sang-úna / saúna (ceb),"2p particle, anterior: event happened in a distant past.",p. 26,"Function-word cue; ceb/hil/war-marked variants are weak cues, other variants stronger"
+discourse_particle,sarâ / karón (ceb) / arón (ceb) / subóng (hil),"2p particle, recent: true now and shortly before and after.",p. 26,"Function-word cue; ceb/hil/war-marked variants are weak cues, other variants stronger"
+discourse_particle,kaáyo / pag-áyo / kaáy / káyo / kay,"2p particle, intensifying: like English 'very'.",p. 26,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+discourse_particle,kunó,"2p particle, reportative: hearsay or second-hand information; also used in requests.",p. 26,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+discourse_particle,bayâ / byâ,"2p particle, factual: marks something as common fact.",p. 26,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+discourse_particle,lagí,"2p particle, verificatory: used to verify earlier claims.",p. 26,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+discourse_particle,da / ra (ceb) / d= / r=,"2p particle, restrictive: the set is complete, nothing more or less.",p. 26,"Function-word cue; ceb/hil/war-marked variants are weak cues, other variants stronger"
+discourse_particle,god,"2p particle, assertive: asserts and corrects disbelief.",p. 26,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+discourse_particle,ngáy-an / gáy-an / ngay(n) / gay(n) / ngáay / diay (ceb),"2p particle, mirative: surprise or lack of prior knowledge.",p. 26,"Function-word cue; ceb/hil/war-marked variants are weak cues, other variants stronger"
+discourse_particle,ba / b=,"2p particle, confirmatory: used in questioning or answering confirmations; distinct from terminal ba.",p. 26,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+discourse_particle,gihápon / gyápon,"2p particle, invariant: unchanged state or persisting action despite intervening events.",p. 26,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+discourse_particle,tingáli / tingáy / (si)gúros (spa),"2p particle, dubitative: expresses doubt or uncertainty.",p. 27,"Function-word cue; ceb/hil/war-marked variants are weak cues, other variants stronger"
+discourse_particle,kúntà / únta (ceb) / tánì (hil) / tà,"2p particle, hypothetical: desire for something to happen, or event not yet happened.",p. 27,"Function-word cue; ceb/hil/war-marked variants are weak cues, other variants stronger"
+discourse_particle,dáyon / láyon / dayn,"2p particle, immediate: event occurs immediately after a prior event.",p. 27,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+discourse_particle,daw / law,"2p particle, quotative: used in quoting; can combine with kunó.",p. 27,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+discourse_particle,hinúon / hinón / nuón / non,"2p particle, contrastive: highlights contrast between current option and an alternative.",p. 27,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+discourse_particle,ánay / usâ (ceb) / sà (ceb),"2p particle, preparative: action done preemptively before another event.",p. 27,"Function-word cue; ceb/hil/war-marked variants are weak cues, other variants stronger"
+discourse_particle,balitáw / bitáw,"2p particle, duplicative: makes an unnoticed similarity salient.",p. 27,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+discourse_particle,intáwon / intáwn / táw(o)n,"2p particle, fatalistic: speaker dislikes something but cannot do anything.",p. 27,"Function-word cue; ceb/hil/war-marked variants are weak cues, other variants stronger"
+discourse_particle,abí / =abí,"2p particle, performative: informs hearer of something unpleasant or not yet known.",p. 27,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+discourse_particle,uróy,"2p particle, contemptuous: shows contempt.",p. 27,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+discourse_particle,áyhan / =áyhan / k(ah)â (ceb),"2p particle, deliberative: used when deliberating over a rhetorical question.",p. 27,"Function-word cue; ceb/hil/war-marked variants are weak cues, other variants stronger"
+discourse_particle,ya,"2p particle, emphatic: marks emphasis; Baran says more data is needed.",p. 27,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+discourse_particle,nyan,"2p particle, prospective: marks an expected future event; more data needed.",p. 28,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+discourse_particle,dáan / ngadáan (hil?),"2p particle, original: current state is identical to the original state.",p. 28,"Function-word cue; ceb/hil/war-marked variants are weak cues, other variants stronger"
+discourse_particle,bahín,"2p particle, improbable: scenarios in rhetorical questions are unlikely; possibly unique; more data needed.",p. 28,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+discourse_particle,túod,"2p particle, affirmative: marks statement as irrefutable from previous lines; more data needed.",p. 28,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+discourse_particle,oy,"Terminal particle, evocative: speaker takes the floor and prompts others to react.",p. 33,Function-word cue: match as token or =clitic; Do not use as dictionary entry; short forms like o/a/no are ambiguous across languages
+discourse_particle,ba,"Terminal particle, restrictive negotiability: lightly keeps the floor, insists, or shifts topic suddenly.",p. 33,Function-word cue: match as token or =clitic; Do not use as dictionary entry; short forms like o/a/no are ambiguous across languages
+discourse_particle,ay,"Terminal particle, error: speaker thinks an utterance is untrue or regrets it; can show surprise.",p. 33,Function-word cue: match as token or =clitic; Do not use as dictionary entry; short forms like o/a/no are ambiguous across languages
+discourse_particle,no,"Terminal particle, prospective alignment: invites interlocutors to join the same topic.",p. 33,Function-word cue: match as token or =clitic; Do not use as dictionary entry; short forms like o/a/no are ambiguous across languages
+discourse_particle,(h)a,"Terminal particle, retrospective alignment: confirms everyone is on the same page.",p. 33,Function-word cue: match as token or =clitic; Do not use as dictionary entry; short forms like o/a/no are ambiguous across languages
+discourse_particle,o / ho (hil),"Terminal particle, presentative: directs attention toward something.",p. 33,Function-word cue: match as token or =clitic; Do not use as dictionary entry; short forms like o/a/no are ambiguous across languages
+discourse_particle,dibá,"Terminal particle, validational: confirms something in a tag question.",p. 33,Function-word cue: match as token or =clitic; Do not use as dictionary entry; short forms like o/a/no are ambiguous across languages
+discourse_particle,bi,"Terminal particle, request: lightly asks someone to do something or focuses an utterance.",p. 33,Function-word cue: match as token or =clitic; Do not use as dictionary entry; short forms like o/a/no are ambiguous across languages
+discourse_particle,mo,"Terminal particle, esoteric: information is exclusive to the speaker; more data needed.",p. 33,Function-word cue: match as token or =clitic; Do not use as dictionary entry; short forms like o/a/no are ambiguous across languages
+discourse_particle,ayád,"Terminal particle, entirety: event completed in its entirety; more data still needed.",p. 34,Function-word cue: match as token or =clitic; Do not use as dictionary entry; short forms like o/a/no are ambiguous across languages
+discourse_particle,o(o) / ng,"Interjection particle, affirmative: equivalent to English yes.",p. 36,Function-word cue: match as token or =clitic; Do not use as dictionary entry; very short forms collide with other languages
+discourse_particle,d(íl)ì,"Interjection particle, negative: equivalent to English no.",p. 36,Function-word cue: match as token or =clitic; Do not use as dictionary entry; very short forms collide with other languages
+discourse_particle,(si)gí,"Interjection particle, agreement: equivalent to English okay.",p. 36,Function-word cue: match as token or =clitic; Do not use as dictionary entry; very short forms collide with other languages
+discourse_particle,(h)oy,"Interjection particle, vocative: not to be confused with evocative.",p. 36,Function-word cue: match as token or =clitic; Do not use as dictionary entry; very short forms collide with other languages
+discourse_particle,sì,"Interjection particle, deterrent: used to shoo animals, especially dogs.",p. 36,Function-word cue: match as token or =clitic; Do not use as dictionary entry; very short forms collide with other languages
+discourse_particle,(ha)lá,"Interjection particle, exclamation.",p. 36,Function-word cue: match as token or =clitic; Do not use as dictionary entry; very short forms collide with other languages
+discourse_particle,(há)hay,"Interjection particle, resignment.",p. 36,Function-word cue: match as token or =clitic; Do not use as dictionary entry; very short forms collide with other languages
+discourse_particle,agóy,"Interjection particle, condolent.",p. 36,Function-word cue: match as token or =clitic; Do not use as dictionary entry; very short forms collide with other languages
+discourse_particle,agáy,"Interjection particle, distress; may be used for metaphorical pain.",p. 37,Function-word cue: match as token or =clitic; Do not use as dictionary entry; very short forms collide with other languages
+discourse_particle,sang / wa,"Interjection particle, disbelief.",p. 37,Function-word cue: match as token or =clitic; Do not use as dictionary entry; very short forms collide with other languages
+discourse_particle,(he)sús / maryósep / pastilán / pískot / pesté / péstoy / átay / átod / yátak / yáwà,"Interjection particle, profanity: grouped for convenience, not synonymous.",p. 37,Function-word cue: match as token or =clitic; Do not use as dictionary entry; very short forms collide with other languages
+discourse_particle,simbakó,"Interjection particle, forestalling: compared with Cebuano simbakú.",p. 37,Function-word cue: match as token or =clitic; Do not use as dictionary entry; very short forms collide with other languages
+discourse_particle,(p(w)éra)buyág,"Interjection particle, warding off: compared with English jinx.",p. 37,Function-word cue: match as token or =clitic; Do not use as dictionary entry; very short forms collide with other languages
+discourse_particle,iníng / ináng,"Interjection particle, word-search or hesitation filler.",p. 37,Function-word cue: match as token or =clitic; Do not use as dictionary entry; very short forms collide with other languages
+discourse_particle,tà / ta,"Interjection particle, resumptive: discourse resumption.","p. 36, p. 37",Function-word cue: match as token or =clitic; Do not use as dictionary entry; very short forms collide with other languages
+discourse_particle,na,"Interjection particle, underscoring.",p. 37,Function-word cue: match as token or =clitic; Do not use as dictionary entry; very short forms collide with other languages
+discourse_particle,aw,"Interjection particle, repair.",p. 37,Function-word cue: match as token or =clitic; Do not use as dictionary entry; very short forms collide with other languages
+discourse_particle,a,"Interjection particle, interruption; compare English ah and um.",p. 37,Function-word cue: match as token or =clitic; Do not use as dictionary entry; very short forms collide with other languages
+discourse_particle,iníng / ináng / qináng / qiníng,Fossilized prominent deictic pronouns plus =ng signal word-searching or hesitation.,p. 58,Hesitation-filler cue; shared function with Cebuano; Do not use as dictionary entry
+discourse_particle,kwan / kuqán (ceb),Null or empty root acting as substitutive filler or censor beside hesitation pronouns.,p. 58,Filler token; ceb-shared; Do not use as dictionary entry
+discourse_particle,biláng,Used by one partner for word-searching and hesitation.,p. 57,Rare cue; Do not use as dictionary entry
+pronoun_distinction,akó / akwar? / ku / ta / ákon / akwar? / ákòceb / akóaceb / nákon / ko,Table 14: 1sg forms across prominent and non-prominent columns as printed together.,p. 29,Closed-class cue; verify column alignment/subscript labels on page before use
+pronoun_distinction,ikáw / ka / ímo / imwar? / imóhaceb? / mo,Table 14: 2sg prominent and non-prominent forms; short ka overwhelmingly preferred over long qikáw.,p. 29,Closed-class cue; verify column alignment/subscript labels on page before use
+pronoun_distinction,kitá / tiká / taká,Table 14: Compound pronoun 1sg.npm acting on 2sg.pm; appears only in 2p.,p. 29,Closed-class cue; verify column alignment/subscript labels on page before use
+pronoun_distinction,s(i)yá / íya / iyáhaceb? / n(í)ya,Table 14: 3sg prominent and non-prominent forms.,p. 29,Closed-class cue; verify column alignment/subscript labels on page before use
+pronoun_distinction,kamí / mi / ámon / amwar? / àmòceb / amó(a)ceb / námon,Table 14: 1pl exclusive forms across columns as printed.,p. 29,Closed-class cue; verify column alignment/subscript labels on page before use
+pronoun_distinction,kitá / ta / kitwar? / áton / átòceb / ató(a)ceb / náton / ta,Table 14: 1pl inclusive forms across columns as printed.,p. 29,Closed-class cue; verify column alignment/subscript labels on page before use
+pronoun_distinction,kamó / mo / ínyo / inyóhaceb? / niínyo / nyo,Table 14: 2pl prominent and non-prominent forms.,p. 29,Closed-class cue; verify column alignment/subscript labels on page before use
+pronoun_distinction,tamó,Table 14: Compound pronoun 1sg.npm acting on 2pl.pm.,p. 29,Closed-class cue; verify column alignment/subscript labels on page before use
+pronoun_distinction,silá / íla / iláhaceb? / níla,Table 14: 3pl prominent and non-prominent forms.,p. 29,Closed-class cue; verify column alignment/subscript labels on page before use
+pronoun_distinction,siláng pápa,"Table 14: Fn a: ni/=ng plus a name after plural pronouns specifies salient members, 'dad and them'.",p. 29,Closed-class cue; verify column alignment/subscript labels on page before use
+pronoun_distinction,sa ákon / sákon / (ka)nákon / kángkon,Table 15: 1sg oblique: sa-forms and ka/ni-forms in free variation.,p. 30,Closed-class cue; verify column alignment/subscript labels on page before use
+pronoun_distinction,sa ímo / sa ímohaceb? / símo / (ka)nímo,Table 15: 2sg oblique forms.,p. 30,Closed-class cue; verify column alignment/subscript labels on page before use
+pronoun_distinction,sa íya / s(í)ya / (ka)níya,Table 15: 3sg oblique forms.,p. 30,Closed-class cue; verify column alignment/subscript labels on page before use
+pronoun_distinction,sa ámon / sámon / (ka)námon,Table 15: 1pl exclusive oblique forms.,p. 30,Closed-class cue; verify column alignment/subscript labels on page before use
+pronoun_distinction,sa át(on) / sa átò / sa ató(a)ceb / sáton / (ka)náton,Table 15: 1pl inclusive oblique forms.,p. 30,Closed-class cue; verify column alignment/subscript labels on page before use
+pronoun_distinction,sa ínyo / sínyo / (ka)nínyo,Table 15: 2pl oblique forms.,p. 30,Closed-class cue; verify column alignment/subscript labels on page before use
+pronoun_distinction,sa íla / síla / sa iláhaceb? / (ka)níla,Table 15: 3pl oblique forms.,p. 30,Closed-class cue; verify column alignment/subscript labels on page before use
+pronoun_distinction,itón / sitón,Table 16: Conceptual non-personal pronoun for ongoing events or topics; possibly unique to the variety.,p. 31,Closed-class cue: match as token or =clitic; Do not use as dictionary entry
+pronoun_distinction,iní / ni / siní,"Table 16: Proximal non-personal pronoun: prominent, non-prominent, oblique.",p. 31,Closed-class cue: match as token or =clitic; Do not use as dictionary entry
+pronoun_distinction,inâ / nâ / sinâ,Table 16: Medial non-personal pronoun forms.,p. 31,Closed-class cue: match as token or =clitic; Do not use as dictionary entry
+pronoun_distinction,ádto / ató / to / sádto / sató,Table 16: Distal non-personal pronoun forms.,p. 31,Closed-class cue: match as token or =clitic; Do not use as dictionary entry
+pronoun_distinction,áni / súbong siní,Table 17: Proximal similative pronoun: a-form and súbong-form.,p. 31,Closed-class cue: match as token or =clitic; Do not use as dictionary entry
+pronoun_distinction,ánà / súbong sinâ,Table 17: Medial similative pronoun.,p. 31,Closed-class cue: match as token or =clitic; Do not use as dictionary entry
+pronoun_distinction,ádto / súbong sádto,Table 17: Distal similative pronoun.,p. 31,Closed-class cue: match as token or =clitic; Do not use as dictionary entry
+pronoun_distinction,súbong=sinâ,"Example (26): similative súbong plus medial pronoun, 'like that'.",p. 31,Closed-class cue: match as token or =clitic; Do not use as dictionary entry
+pronoun_distinction,dirí / darâ / dihil? / arí / ngarí,"Table 18: Proximal specific locative pronouns: definite, indefinite, directional.",p. 32,Closed-class cue; verify column alignment/subscript labels on page before use
+pronoun_distinction,dínhi / ánhi / ngánhi,Table 18: Proximal general-vicinity locative pronouns.,p. 32,Closed-class cue; verify column alignment/subscript labels on page before use
+pronoun_distinction,dirâ / dihâ / dâhil? / arâ / ngarâ,Table 18: Medial specific locative pronouns.,p. 32,Closed-class cue; verify column alignment/subscript labels on page before use
+pronoun_distinction,dínhâ / ánhà / ngánhà,Table 18: Medial general-vicinity locative pronouns.,p. 32,Closed-class cue; verify column alignment/subscript labels on page before use
+pronoun_distinction,dídto / ádto / ngádto,Table 18: Distal locative pronouns; directional means 'towards'.,p. 32,Closed-class cue; verify column alignment/subscript labels on page before use
+pronoun_distinction,sín-o / sin=,Table 19: interrogative pronoun for 'who'.,p. 32,Closed-class cue; verify column alignment/subscript labels on page before use
+pronoun_distinction,náno / ngáno / na= / anóhil,Table 19: interrogative pronoun for 'what'.,p. 32,Closed-class cue; verify column alignment/subscript labels on page before use
+pronoun_distinction,sán-o / kán-o,Table 19: interrogative pronoun for 'when'.,p. 32,Closed-class cue; verify column alignment/subscript labels on page before use
+pronoun_distinction,háin / hayn / hay=,Table 19: interrogative pronoun for 'where' (indefinite/epl).,p. 32,Closed-class cue; verify column alignment/subscript labels on page before use
+pronoun_distinction,di(í)n,Table 19: interrogative pronoun for 'where' (definite).,p. 32,Closed-class cue; verify column alignment/subscript labels on page before use
+pronoun_distinction,ngaá / nga= / ngánoceb,Table 19: interrogative pronoun for 'why'.,p. 32,Closed-class cue; verify column alignment/subscript labels on page before use
+pronoun_distinction,anó,Table 19: interrogative pronoun for 'how'.,p. 32,Closed-class cue; verify column alignment/subscript labels on page before use
+pronoun_distinction,pilá,Table 19: interrogative pronoun for 'how many'.,p. 32,Closed-class cue; verify column alignment/subscript labels on page before use
+pronoun_distinction,(tag)pilá,Table 19: interrogative pronoun for 'how much'.,p. 32,Closed-class cue; verify column alignment/subscript labels on page before use
+pronoun_distinction,iní / inâ / ádto,"Proximal marks new, medial recent, distal old information in discourse tracking.",p. 57,Closed-class cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,ang / =ng,Table 9: Definite prominent adposition marking the privileged syntactic argument.,p. 20,Closed-class cue; verify column placement on p. 20; Do not use as dictionary entry
+grammar_feature,san(g) / sa (ceb) / =s (ceb),Table 9: Definite non-prominent adposition; also marks possessors.,p. 20,Closed-class cue; verify column placement on p. 20; Do not use as dictionary entry
+grammar_feature,sin(g) / og (ceb) / =g (ceb),Table 9: Indefinite non-prominent adposition.,p. 20,Closed-class cue; verify column placement on p. 20; Do not use as dictionary entry
+grammar_feature,sa / =s / s=,"Table 9: Oblique adposition, indefinite; definite oblique used for time.",p. 20,Closed-class cue; verify column placement on p. 20; Do not use as dictionary entry
+grammar_feature,=y,Table 9: Neutral adposition marking indefinite undergoers; non-theme use possibly unique.,p. 20,Closed-class cue; verify column placement on p. 20; Do not use as dictionary entry
+grammar_feature,si / =s,Table 9: Personal singular prominent adposition.,p. 20,Closed-class cue; verify column placement on p. 20; Do not use as dictionary entry
+grammar_feature,kan(g) / ka / kay (tgl),Table 9: Personal singular non-prominent/oblique forms.,p. 20,Closed-class cue; verify column placement on p. 20; Do not use as dictionary entry
+grammar_feature,ni / =ng,Table 9: Personal singular non-prominent adposition.,p. 20,Closed-class cue; verify column placement on p. 20; Do not use as dictionary entry
+grammar_feature,sila (si) / silas,Table 9: Personal plural prominent forms.,p. 20,Closed-class cue; verify column placement on p. 20; Do not use as dictionary entry
+grammar_feature,ila(ng) / ila ka,Table 9: Personal plural forms as printed in the oblique/neutral area.,p. 20,Closed-class cue; verify column placement on p. 20; Do not use as dictionary entry
+grammar_feature,nila (ni) / nilang,Table 9: Personal plural non-prominent forms.,p. 20,Closed-class cue; verify column placement on p. 20; Do not use as dictionary entry
+grammar_feature,kanila(ng) / sa ila(ng),Table 9: Personal plural oblique forms.,p. 20,Closed-class cue; verify column placement on p. 20; Do not use as dictionary entry
+grammar_feature,=ng / =s / =y,Replacive enclitic forms: =ng replaces -n and glottal stop; =s attaches to consonants; =y replaces consonants.,p. 19,Clitic orthography cue; Do not use as dictionary entry
+grammar_feature,=kapin,Table 10 non-paradigmatic adposition: or.more; used with numerals.,p. 22,Proclitic cue; Do not use as dictionary entry
+grammar_feature,ala= / alas=,"Table 10 non-paradigmatic adposition: 'hour'; used with úna and sometimes saís/says, syéte.",p. 22,Proclitic cue; Do not use as dictionary entry
+grammar_feature,bahin=,Table 10 non-paradigmatic adposition: 'regarding'; used before obliques.,p. 22,Proclitic cue; Do not use as dictionary entry
+grammar_feature,halin= / gikan= (ceb?),Table 10 non-paradigmatic adposition: source; used before obliques and locatives.,p. 22,Proclitic cue; Do not use as dictionary entry
+grammar_feature,halos=,Table 10 non-paradigmatic adposition: 'almost'.,p. 22,Proclitic cue; Do not use as dictionary entry
+grammar_feature,hangtod=,Table 10 non-paradigmatic adposition: 'until'; used before obliques.,p. 22,Proclitic cue; Do not use as dictionary entry
+grammar_feature,hasta=,Table 10 non-paradigmatic adposition: 'including'; used before paradigmatic adpositions.,p. 22,Proclitic cue; Do not use as dictionary entry
+grammar_feature,ka=,Table 10 non-paradigmatic adposition: honorific used only with human names.,p. 22,Proclitic cue; Do not use as dictionary entry
+grammar_feature,kaysa=,Table 10 non-paradigmatic adposition: comparative 'than'.,p. 22,Proclitic cue; Do not use as dictionary entry
+grammar_feature,mas=,Table 10 non-paradigmatic adposition: comparative 'more'.,p. 22,Proclitic cue; Do not use as dictionary entry
+grammar_feature,may= (epl),Table 10 non-paradigmatic adposition: existential-possessive-locative proclitic.,p. 22,Proclitic cue; Do not use as dictionary entry
+grammar_feature,may= (near),Table 10 non-paradigmatic adposition: 'near'; used with locations.,p. 22,Proclitic cue; Do not use as dictionary entry
+grammar_feature,medyo=,Table 10 non-paradigmatic adposition: 'somewhat'.,p. 23,Proclitic cue; Do not use as dictionary entry
+grammar_feature,mga= (estimate),Table 10 non-paradigmatic adposition: estimates with numerals and pilá 'few'.,p. 23,Proclitic cue; Do not use as dictionary entry
+grammar_feature,mga= (plural),Table 10 non-paradigmatic adposition: plural attached directly to nouns.,p. 23,Proclitic cue; Do not use as dictionary entry
+grammar_feature,nunot= / tungod= / gumikan=,Table 10 non-paradigmatic adposition: cause; used before obliques.,p. 23,Proclitic cue; Do not use as dictionary entry
+grammar_feature,para= (benefactive),Table 10 non-paradigmatic adposition: used before obliques and attached to beneficiaries.,p. 23,Proclitic cue; Do not use as dictionary entry
+grammar_feature,para= (purposive),Table 10 non-paradigmatic adposition: used before locatives.,p. 23,Proclitic cue; Do not use as dictionary entry
+grammar_feature,puros=,Table 10 non-paradigmatic adposition: 'entirely'.,p. 23,Proclitic cue; Do not use as dictionary entry
+grammar_feature,subong=,Table 10 non-paradigmatic adposition: similative; used before obliques.,p. 23,Proclitic cue; Do not use as dictionary entry
+grammar_feature,taga= / kada= (spa),Table 10 non-paradigmatic adposition: 'each/every'.,p. 23,Proclitic cue; Do not use as dictionary entry
+grammar_feature,apán / peró (spa),Table 11 phrasal connective: 'however'; can also connect clauses.,p. 23,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,i / =y,Table 11 phrasal connective: 'and' between Spanish numerals.,p. 23,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,ka,Table 11 phrasal connective: counter after numerals.,p. 23,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,kag / ug (ceb) / =g,Table 11 phrasal connective: 'and'.,p. 23,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,nga / =n(g) (intensifier),"Table 11 phrasal connective: intensifier, e.g. mogamáy nga mogamáy.",p. 23,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,nga / =n(g) (modifier),Table 11 phrasal connective: introduces modifiers and modifier clauses.,p. 23,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,o,Table 11 phrasal connective: 'or'.,p. 23,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,sámtang,Table 12 clausal connective: 'while'.,p. 24,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,kun(g),Table 12 clausal connective: 'conditional'.,p. 24,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,humán / tápos / ántes,Table 12 clausal connective: 'after'.,p. 24,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,(ú)nyà / nyan / tápos / dáyon / láyon / dasón,Table 12 clausal connective: 'then'.,p. 24,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,úsà,Table 12 clausal connective: 'before'.,p. 24,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,sunód,Table 12 clausal connective: 'next'.,p. 24,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,kay,Table 12 clausal connective: rationale.,p. 24,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,ímbes,Table 12 clausal connective: 'instead of'.,p. 24,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,áron / paráspa,Table 12 clausal connective: 'so that'.,p. 24,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,sukád,Table 12 clausal connective: 'ever since'.,p. 24,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,(kún)dì / tìhil?,Table 12 clausal connective: 'thus'.,p. 24,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,balé,Table 12 clausal connective: 'in other words'.,p. 24,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,totál,Table 12 clausal connective: 'anyways'.,p. 24,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,bastá,Table 12 clausal connective: 'as long as'.,p. 24,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,alang-álang / alangán / a'ng / syémpre,Table 21 modal particle: indubitable.,p. 34,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,ángay / dápat (tgl?),Table 21 modal particle: obligatory.,p. 34,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,ay(áw),Table 21 modal particle: prohibitive; takes non-prominent sing/og marked argument.,p. 34,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,básin,Table 21 modal particle: weak possibility.,p. 34,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,bastá,Table 21 modal particle: 'as long as'.,p. 34,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,bísan,Table 21 modal particle: 'even if'.,p. 34,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,d(íl)ì,Table 21 modal particle: negative; also negative description with nouns.,p. 34,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,daw / morág (ceb),Table 21 modal particle: similative.,p. 34,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,kina(há)nglan / kaylángan,Table 21 modal particle: necessity.,p. 34,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,kunúhay,Table 21 modal particle: 'suppose'.,p. 34,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,pwéde / púyde (spa),Table 21 modal particle: potential.,p. 34,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,pwéde / púyde / kasaráng / kaantígo / kantígo,Table 21 modal particle: abilitative.,p. 34,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,pwéra,Table 21 modal particle: 'not unless'.,p. 34,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,síge / pérme (spa),Table 21 modal particle: constant.,p. 34,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,syáro,Table 21 modal particle: exasperation.,p. 34,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,tungód,Table 21 modal particle: cause.,p. 34,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,urtimó,Table 21 modal particle: 'even unexpected'.,p. 34,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,usáhay / tyágsa / panyágsa / tágsa / panágsa,Table 21 modal particle: infrequent.,p. 34,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,w(al)â,Table 21 modal particle: negative epl.,p. 34,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,bwas,Table 22 temporal particle: 'tomorrow'.,p. 36,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,kákyop / kakyóp,Table 22 temporal particle: 'yesterday'.,p. 36,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,kalína,Table 22 temporal particle: 'a while ago'.,p. 36,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,nyan / (qú)nyà (ceb),Table 22 temporal particle: 'in a while'.,p. 36,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,puhón,Table 22 temporal particle: 'soon'.,p. 36,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,san(g)-úna / saúna (ceb),Table 22 temporal particle: 'before'.,p. 36,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,sarâ / karón (ceb) / subóng (hil),Table 22 temporal particle: 'today/now'.,p. 36,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,sunód (period),Table 22 temporal particle: 'next (period)'.,p. 36,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,taudtaód,Table 22 temporal particle: 'later'.,p. 36,Function-word cue: match as token or =clitic; Do not use as dictionary entry
+grammar_feature,<ingm> / <im> / ming- / ning-,Remote perfective actor realis; variants occur in unexplained variation.,p. 43,Affix variant set; Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,ni- / mi-,Recent perfective actor realis.,p. 43,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,n- / m-,Imperfective actor realis/irrealis.,p. 43,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,(na)ka- / (ma)ka-,Happenstantial actor affixes.,p. 43,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,gi-,Perfective undergoer realis.,p. 43,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,gin(g)-,Imperfective undergoer realis.,p. 43,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,na- / ma-,Happenstantial undergoer realis and irrealis.,p. 43,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,<um> / <in>,Fossilized voice infixes occurring only in some forms.,p. 43,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,ga- / ng-,"Contractions of n-/m- with pag(a)- and paN-, e.g. ga-buhat, ng-uhà.",p. 44,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,pag(a)- / paN- / panag- / pakig-,Stem-forming affixes required with imperfective actor voice.,p. 44,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,pag(a)- / pakig- / panag- / paN-,"Type 1 continuous, comitative, plural.simultaneous and distributive stem-forming affixes.",p. 46,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,<in> / -ay / pa(si)-,"Type 2 iterative, reciprocal and directional stem-forming affixes.",p. 46,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,root~ / Cu~ / -l-V~,Frequentive reduplication; -l-V~ used when root begins with q.,p. 46,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,pa-,Causative stem-forming affix adding an argument.,p. 46,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,ka-,Auto-experiential and multiplicative stem-forming affix.,p. 46,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,<g> / si-,Plural stem-forming affixes; <g> attested in one example.,p. 46,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,ha- / hi-,"Aesthetic/distantial affixes, happenstantial only.",p. 46,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,-(h)on / -(h)a / i- / -(h)an / -(h)i,Undergoer specifier suffixes and prefix by irrealis type.,p. 47,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,pag(ka)- / inig(ka)- / ig(ka)- / ing- / ka-,Non-voice realis and irrealis timeframe affixes forming subordinate clauses.,p. 47,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,pamáyad / pangbáyad,"paN- deletes initial stop of stem, pang- does not; only /N/ versus /ŋ/ contrast.",p. 14,Affix contrast; Do not use as dictionary entry
+grammar_feature,ára / ári / ádto / túa,"Existential-possessive-locative forms by distance, plus negative w(al)â/wà.",p. 48,Closed-class cue; Do not use as dictionary entry
+grammar_feature,karí / karâ / kádto,"Underived motion verbs: proximal, medial, distal.",p. 49,Closed-class cue; Do not use as dictionary entry
+grammar_feature,pasingarí / pasingarâ / pasingádto,Derived motion verbs formed with pasi-.,p. 49,Closed-class cue; Do not use as dictionary entry
+grammar_feature,silíng / sing / segón (spa),Irregular 'say' verb taking non-prominent actor.,p. 49,Closed-class cue; Do not use as dictionary entry
+grammar_feature,ánà / n=,Irregular 'say' verb taking prominent actor.,p. 49,Closed-class cue; Do not use as dictionary entry
+grammar_feature,ganáhan / gústo (spa),Irregular 'want' verb with prominent actor.,p. 49,Closed-class cue; Do not use as dictionary entry
+grammar_feature,ambót / qámbot,'I do not know'; takes oblique and nga/Ø or kag/og undergoer.,p. 49,Strong Bantayanon-leaning cue; Do not use as dictionary entry
+grammar_feature,(ka)nákon / kángkon / kunákon,'I say'; oblique first person singular pronoun used as verb.,p. 49,Closed-class cue; Do not use as dictionary entry
+grammar_feature,silíng / síngg,"Suppletive stem sínggan from 'say' through deletion, assimilation and metathesis.",p. 50,Stem variant; Do not use as dictionary entry
+grammar_feature,hátag / tágà,"Irregular stem tágà for 'give', via metathesis.",p. 50,Stem variant; Do not use as dictionary entry
+grammar_feature,(pa)sagád / (pa)ságdà,"Irregular stem for 'leave alone', via metathesis.",p. 50,Stem variant; Do not use as dictionary entry
+grammar_feature,tán-aw / aw,Irregular stem aw for 'look' with first-syllable loss.,p. 50,Stem variant; Do not use as dictionary entry
+grammar_feature,náno / qanó,Irregular stem qanó for 'what' in all derivatives.,p. 50,Stem variant; Do not use as dictionary entry
+grammar_feature,qákon / qámon / qáton / qákò / qámò / qátò,Possessive pronoun stems used as irregular verb stems.,p. 50,Stem variant; Do not use as dictionary entry
+grammar_feature,amó / am=,Presentative verb used to present or define a salient referent or conclusion.,p. 50,Closed-class cue; Do not use as dictionary entry
+grammar_feature,kay,"Comment marker after dislocated topic, distinct from rationale kay.",p. 56,Shared with ceb; Do not use as dictionary entry
+grammar_feature,-((V)r)a,"Table 24 nominal derivation: feminine, e.g. doktóra",p. 38,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,-((V)r)o,"Table 24 nominal derivation: masculine, e.g. hilónggo",p. 38,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,-(an)án,"Table 24 nominal derivation: locus, e.g. sakyanán",p. 38,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,(pag)ka-,"Table 24 nominal derivation: quality, e.g. kalisód",p. 38,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,<um>,"Table 24 nominal derivation: fossilized, e.g. gumíkan",p. 38,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,-ang,"Table 24 nominal derivation: nickname, e.g. Vívyang",p. 38,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,Cu~,"Table 24 nominal derivation: diminutive, e.g. kukamálig",p. 38,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,hiN- / haN-,"Table 24 nominal derivation: fossilized, e.g. hinúmdom",p. 38,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,-in- -án,"Table 24 nominal derivation: result, e.g. sinultián",p. 38,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,-íng,"Table 24 nominal derivation: nickname, e.g. Jolíng",p. 38,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,ka-,"Table 24 nominal derivation: co-, e.g. kaúpod",p. 38,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,ka- -(h)an,"Table 24 nominal derivation: collective, e.g. kalabánan",p. 38,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,maN- -ay,"Table 24 nominal derivation: doer.habitual.pl, e.g. manganákay",p. 38,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,maN-CV~,"Table 24 nominal derivation: doer.obliged, e.g. mananagát",p. 39,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,manog-,"Table 24 nominal derivation: doer.obliged, e.g. manogdúslak",p. 39,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,pa-,"Table 24 nominal derivation: causative, e.g. padáyon",p. 39,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,paN-,"Table 24 nominal derivation: distributive, e.g. pangítà",p. 39,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,paN- -on,"Table 24 nominal derivation: activity, e.g. pangisdáon",p. 39,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,pani-,"Table 24 nominal derivation: eating time, e.g. paniúdto",p. 39,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,root~,"Table 24 nominal derivation: diminutive, e.g. dyagan-dyagán",p. 39,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,Gágà,Table 24 nominal derivation: special nickname form replacing names as different as Emily or Arlene.,p. 39,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,hápit,"Table 24 nominal derivation: adverbializer by stress shift to penultima, from hapít.",p. 39,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,míngaw,"Table 24 nominal derivation: process noun by stress shift to penultima, from mingáw.",p. 39,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,kuhâ,"Table 24 nominal derivation: product noun by stress shift to ultima, from kúhà.",p. 39,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,tag-,"Table 24 nominal derivation: 'every', e.g. tag-tungang-gáb-i.",p. 39,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,taga-,"Table 24 nominal derivation: 'from', e.g. taga-Malbago.",p. 39,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,ti-,"Table 24 nominal derivation: fossilized, e.g. tibuók.",p. 39,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,tigtag(a)-,"Table 24 nominal derivation: doer.habitual, e.g. tigkaón.",p. 39,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,tigting- (ceb?),"Table 24 nominal derivation: time period, e.g. tigquwán.",p. 39,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,V~<l> -un,"Table 24 nominal derivation: intended, e.g. qilímnon.",p. 39,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,mag-,"Co-plural prefix, e.g. mag-útod 'siblings'.",p. 40,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,ka- -an,Collective plural; example ka-puya-hán 'the kids' time'.,p. 40,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,ika-,Ordinal prefix on numerals; 'first' uses suppletive qúna.,p. 40,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,us(á) / isá (tgl?) / úna / uno,Table 25 numeral forms for 'one'; native and Spanish sets.,p. 40,Number-word cue; Do not use as dictionary entry
+grammar_feature,duhá / dos,Table 25 numeral forms for 'two'; native and Spanish sets.,p. 40,Number-word cue; Do not use as dictionary entry
+grammar_feature,tyo / tuló (ceb) / tres,Table 25 numeral forms for 'three'; native and Spanish sets.,p. 40,Number-word cue; Do not use as dictionary entry
+grammar_feature,upát / kwátro,Table 25 numeral forms for 'four'; native and Spanish sets.,p. 40,Number-word cue; Do not use as dictionary entry
+grammar_feature,limá / síngko,Table 25 numeral forms for 'five'; native and Spanish sets.,p. 40,Number-word cue; Do not use as dictionary entry
+grammar_feature,unóm / saís / says,Table 25 numeral forms for 'six'; native and Spanish sets.,p. 40,Number-word cue; Do not use as dictionary entry
+grammar_feature,pitó / syéte,Table 25 numeral forms for 'seven'; native and Spanish sets.,p. 40,Number-word cue; Do not use as dictionary entry
+grammar_feature,waw' / ótso,Table 25 numeral forms for 'eight'; native and Spanish sets.,p. 41,Number-word cue; Do not use as dictionary entry
+grammar_feature,syam / núybe,Table 25 numeral forms for 'nine'; native and Spanish sets.,p. 41,Number-word cue; Do not use as dictionary entry
+grammar_feature,dyes / díse,Table 25 numeral forms for 'ten'; native and Spanish sets.,p. 41,Number-word cue; Do not use as dictionary entry
+grammar_feature,ónse / dóse / trése / kínse,"Spanish numerals eleven to fourteen; sixteen to nineteen add díse-, e.g. disesyéte.",p. 41,spa numeral set; Do not use as dictionary entry
+grammar_feature,báynte / tráynta / kwarínta / singkwénta / saysénta / siténta / otsénta / nobénta,Spanish tens twenty through ninety.,p. 41,spa numeral set; Do not use as dictionary entry
+grammar_feature,gatós / syen / líbo / mil,Native and Spanish hundred and thousand.,p. 41,Number-word cue; Do not use as dictionary entry
+grammar_feature,(dó)dong,Table 26 honorific/title: younger man.,p. 42,Kin/title token with reduced forms; Do not use as dictionary entry
+grammar_feature,(láng)gà,Table 26 honorific/title: dear; used toward a younger non-intimate person.,p. 42,Kin/title token with reduced forms; Do not use as dictionary entry
+grammar_feature,(ló)lo,Table 26 honorific/title: grandfather.,p. 42,Kin/title token with reduced forms; Do not use as dictionary entry
+grammar_feature,(lól)a,Table 26 honorific/title: grandmother.,p. 42,Kin/title token with reduced forms; Do not use as dictionary entry
+grammar_feature,(má)ma,Table 26 honorific/title: mother; amáy/amahán (ceb) in third person.,p. 42,Kin/title token with reduced forms; Do not use as dictionary entry
+grammar_feature,(má)nang,Table 26 honorific/title: older woman.,p. 42,Kin/title token with reduced forms; Do not use as dictionary entry
+grammar_feature,(má)nong,Table 26 honorific/title: older man.,p. 42,Kin/title token with reduced forms; Do not use as dictionary entry
+grammar_feature,(pá)pa,Table 26 honorific/title: father; ilóy/inahán (ceb) in third person.,p. 42,Kin/title token with reduced forms; Do not use as dictionary entry
+grammar_feature,(qín)day,Table 26 honorific/title: younger woman.,p. 42,Kin/title token with reduced forms; Do not use as dictionary entry
+grammar_feature,(sé)nyor,Table 26 honorific/title: venerable; used for male saints with san.,p. 42,Kin/title token with reduced forms; Do not use as dictionary entry
+grammar_feature,doktór / doktóra,Table 26 honorific/title: doctor.,p. 42,Kin/title token with reduced forms; Do not use as dictionary entry
+grammar_feature,kapitán,Table 26 honorific/title: captain.,p. 42,Kin/title token with reduced forms; Do not use as dictionary entry
+grammar_feature,mameng,"Table 26 honorific/title: older woman, formal; not for older sibling.",p. 42,Kin/title token with reduced forms; Do not use as dictionary entry
+grammar_feature,máre,Table 26 honorific/title: friend (woman).,p. 42,Kin/title token with reduced forms; Do not use as dictionary entry
+grammar_feature,mayór,Table 26 honorific/title: mayor.,p. 42,Kin/title token with reduced forms; Do not use as dictionary entry
+grammar_feature,pare,Table 26 honorific/title: friend (man).,p. 42,Kin/title token with reduced forms; Do not use as dictionary entry
+grammar_feature,san,Table 26 honorific/title: saint.,p. 42,Kin/title token with reduced forms; Do not use as dictionary entry
+grammar_feature,sireng,"Table 26 honorific/title: older man, formal; not for older sibling.",p. 42,Kin/title token with reduced forms; Do not use as dictionary entry
+grammar_feature,t(í)yà,Table 26 honorific/title: aunt.,p. 42,Kin/title token with reduced forms; Do not use as dictionary entry
+grammar_feature,t(í)yò,Table 26 honorific/title: uncle.,p. 42,Kin/title token with reduced forms; Do not use as dictionary entry
+grammar_feature,tatà,"Table 26 honorific/title: aunt/uncle, gender-neutral.",p. 42,Kin/title token with reduced forms; Do not use as dictionary entry
+grammar_feature,ka=Bobby,Example (48): honorific ka= before a name for equal-rank third-person reference.,p. 41,ka= is possibly unique; Do not use as dictionary entry
+grammar_feature,t(i)yà=Letty,Example (49): title form of an honorific attached to a name.,p. 41,Do not use as dictionary entry
+grammar_feature,lánggà > langgâ,Vocatives form by stress shift to the ultima; shared with Cebuano and Waray.,p. 42,Vocative stress; diacritics rarely written; Do not use as dictionary entry
+grammar_feature,pinaka- / kina- -an / ka- -an,"Adjectival derivation: Superlative affixes, e.g. pinakatrápik, kinatibúk-an, kamagwángan.",p. 52,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,damò-dámò,"Adjectival derivation: Reduplicated adjective gives approximative meaning, 'quite a lot'.",p. 52,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,<g>,"Adjectival derivation: Plural infix only on dimension adjectives, e.g. lagyom, dágkò.",p. 52,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,-(á)non,"Adjectival derivation: origin, e.g. Lawisánon.",p. 52,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,<in>,"Adjectival derivation: manner, e.g. ináswang; or language, e.g. Binisayâ.","p. 52, p. 53",Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,-án,"Adjectival derivation: stereotype, e.g. hiloán.",p. 53,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,-ón / -(á)dos (spa),"Adjectival derivation: characteristic, e.g. hilumón, kilyádo, kantiládo.",p. 53,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,pang-,"Adjectival derivation: instrument, e.g. panggobyérno.",p. 53,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,ma-,"Adjectival derivation: stative, e.g. madámò.",p. 53,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,(pag)ka- / ((pag)ka-)root~ / -(h)a,"Adjectival derivation: Exclamatory adjective affixes, e.g. ka-bírò.",p. 53,Bound affix: Do not use as dictionary entry; possible morphological cue
+grammar_feature,mas= / médyo=,Comparative mas and somewhat médyo mark only adjectives.,p. 52,Closed-class cue; Do not use as dictionary entry
+grammar_feature,Damo pa sing angay ipadayon kag paghikaplagan,Baran's own Bantayanon sentence: 'there is much left to continue and discover'.,p. 59,Rare running-text sample; sing/kag are Linawis-leaning cues; Do not use as dictionary entry
+grammar_feature,Damo gayd kay nga salamat sa inyo nga tanan!,Baran's own Linawis thanks sentence in the acknowledgments.,p. 59,Rare running-text sample; Do not use as dictionary entry
+grammar_feature,ádto,"Syncretism: distal ádto read as non-personal, similative, indefinite locative, epl or old information.",p. 59,Highly polyfunctional token; Do not use as dictionary entry
